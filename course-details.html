@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinical Research Course — Rainbow Research</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{primary:'#0F52FF',navy:'#071B4D','light-blue':'#EAF2FF'}}}}</script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50">
+
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-gray-100 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 md:px-6 lg:px-8">
+      <div class="h-20 flex items-center justify-between">
+        <a href="/" class="flex items-center gap-2.5 shrink-0">
+          <div class="w-10 h-10 rounded-full bg-gradient-to-br from-red-400 via-yellow-400 to-blue-500 flex items-center justify-center"><span class="text-white font-bold text-xs">RR</span></div>
+          <span class="font-bold text-lg text-navy leading-tight">Rainbow<br><span class="text-primary">Research</span></span>
+        </a>
+        <div class="hidden lg:flex items-center gap-8">
+          <a href="/" class="nav-link text-sm font-medium text-gray-600 hover:text-primary">Home</a>
+          <a href="/about" class="nav-link text-sm font-medium text-gray-600 hover:text-primary">About Us</a>
+          <a href="/courses" class="nav-link active text-sm font-medium">Courses</a>
+          <a href="/services" class="nav-link text-sm font-medium text-gray-600 hover:text-primary">Services</a>
+          <a href="/#why-us" class="nav-link text-sm font-medium text-gray-600 hover:text-primary">Why Us</a>
+          <a href="/#contact" class="nav-link text-sm font-medium text-gray-600 hover:text-primary">Contact</a>
+        </div>
+        <a href="/#contact" class="hidden lg:inline-flex px-5 py-2.5 bg-primary text-white text-sm font-semibold rounded-xl hover:bg-blue-700">Enquiry Now</a>
+        <button id="mobile-menu-btn" class="lg:hidden p-2" aria-label="Menu"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
+      <div id="mobile-menu" class="hidden flex-col gap-1 pb-4 lg:hidden">
+        <a href="/courses" class="py-2.5 px-4 rounded-lg bg-light-blue text-primary font-medium">Courses</a>
+        <a href="/" class="py-2.5 px-4 rounded-lg hover:bg-light-blue">Home</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Course Hero -->
+    <section class="bg-white py-10 md:py-14 border-b border-gray-100">
+      <div class="max-w-7xl mx-auto px-4 md:px-6 lg:px-8 grid lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <nav class="text-sm text-primary font-medium mb-4"><a href="/">Home</a> <span class="text-gray-400 mx-1">›</span> <a href="/courses">Courses</a> <span class="text-gray-400 mx-1">›</span> Clinical Research</nav>
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="px-3 py-1 bg-light-blue text-primary text-xs font-semibold rounded-full">Clinical Research</span>
+            <span class="px-3 py-1 bg-amber-50 text-amber-700 text-xs font-semibold rounded-full">POPULAR</span>
+          </div>
+          <h1 class="text-3xl md:text-4xl font-extrabold text-navy">Clinical Research Course</h1>
+          <p class="mt-4 text-gray-600 leading-relaxed">Master GCP guidelines, study design, monitoring, and regulatory compliance with hands-on training from industry experts.</p>
+          <div class="flex flex-wrap items-center gap-6 mt-6 text-sm">
+            <span class="flex items-center gap-1 text-amber-500 font-semibold">★ 4.8 <span class="text-gray-500 font-normal">(245 reviews)</span></span>
+            <span class="text-gray-500">1,250+ Students Enrolled</span>
+            <span class="flex items-center gap-1 text-gray-600"><svg class="w-4 h-4 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>3 Months</span>
+            <span class="text-gray-600">Beginner to Intermediate</span>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?w=800&q=80" alt="Clinical Research Course" class="w-full h-[320px] md:h-[380px] object-cover rounded-2xl shadow-lg">
+      </div>
+    </section>
+
+    <!-- Tabs -->
+    <div class="bg-white border-b border-gray-100 sticky top-20 z-30">
+      <div class="max-w-7xl mx-auto px-4 md:px-6 lg:px-8 flex gap-6 overflow-x-auto">
+        <button class="tab-btn active py-4 text-sm whitespace-nowrap" data-tab="overview">Overview</button>
+        <button class="tab-btn py-4 text-sm text-gray-500 whitespace-nowrap" data-tab="curriculum">Curriculum</button>
+        <button class="tab-btn py-4 text-sm text-gray-500 whitespace-nowrap" data-tab="instructor">Instructor</button>
+        <button class="tab-btn py-4 text-sm text-gray-500 whitespace-nowrap" data-tab="reviews">Reviews</button>
+        <button class="tab-btn py-4 text-sm text-gray-500 whitespace-nowrap" data-tab="faq">FAQ</button>
+      </div>
+    </div>
+
+    <section class="py-10 md:py-14">
+      <div class="max-w-7xl mx-auto px-4 md:px-6 lg:px-8 grid lg:grid-cols-3 gap-10">
+        <!-- Main Content -->
+        <div class="lg:col-span-2 space-y-10">
+          <div id="overview" class="tab-panel bg-white rounded-2xl border border-gray-100 p-6 md:p-8 shadow-sm">
+            <h2 class="text-2xl font-bold text-navy mb-4">About This Course</h2>
+            <p class="text-gray-600 leading-relaxed">This comprehensive Clinical Research program covers the entire clinical trial lifecycle—from protocol development to regulatory submissions. Designed for aspiring CRAs, CRCs, and clinical research professionals.</p>
+            <ul class="mt-6 space-y-3">
+              <li class="flex items-center gap-3 text-gray-700"><span class="w-6 h-6 rounded-full bg-primary flex items-center justify-center shrink-0"><svg class="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span>ICH-GCP guidelines and regulatory frameworks</li>
+              <li class="flex items-center gap-3 text-gray-700"><span class="w-6 h-6 rounded-full bg-primary flex items-center justify-center shrink-0"><svg class="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span>Study design and protocol development</li>
+              <li class="flex items-center gap-3 text-gray-700"><span class="w-6 h-6 rounded-full bg-primary flex items-center justify-center shrink-0"><svg class="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span>Site monitoring and audit preparation</li>
+            </ul>
+
+            <h3 class="text-xl font-bold text-navy mt-10 mb-6">What You Will Learn</h3>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="flex gap-3 p-4 rounded-xl bg-light-blue/50"><span class="text-primary shrink-0">📋</span><span class="text-sm font-medium text-gray-700">Fundamentals of Clinical Research</span></div>
+              <div class="flex gap-3 p-4 rounded-xl bg-light-blue/50"><span class="text-primary shrink-0">🔬</span><span class="text-sm font-medium text-gray-700">Study Designs & Trial Phases</span></div>
+              <div class="flex gap-3 p-4 rounded-xl bg-light-blue/50"><span class="text-primary shrink-0">📊</span><span class="text-sm font-medium text-gray-700">GCP & Regulatory Compliance</span></div>
+              <div class="flex gap-3 p-4 rounded-xl bg-light-blue/50"><span class="text-primary shrink-0">💼</span><span class="text-sm font-medium text-gray-700">Site Management & Monitoring</span></div>
+              <div class="flex gap-3 p-4 rounded-xl bg-light-blue/50"><span class="text-primary shrink-0">📝</span><span class="text-sm font-medium text-gray-700">Documentation & Reporting</span></div>
+              <div class="flex gap-3 p-4 rounded-xl bg-light-blue/50"><span class="text-primary shrink-0">🎯</span><span class="text-sm font-medium text-gray-700">Career Guidance & Placement</span></div>
+            </div>
+          </div>
+
+          <div id="curriculum" class="tab-panel hidden bg-white rounded-2xl border border-gray-100 p-6 md:p-8 shadow-sm">
+            <h2 class="text-2xl font-bold text-navy mb-6">Curriculum Overview</h2>
+            <div class="space-y-3">
+              <div class="border border-gray-100 rounded-xl overflow-hidden">
+                <button class="accordion-trigger w-full flex items-center justify-between p-4 text-left font-semibold text-navy hover:bg-gray-50">
+                  Module 1: Introduction to Clinical Research
+                  <span class="text-sm text-gray-500 font-normal mr-4">8 Lessons</span>
+                  <svg class="accordion-icon w-5 h-5 text-gray-400 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                </button>
+                <div class="accordion-content px-4 pb-4 text-sm text-gray-600">Overview of clinical trials, roles, and career paths in CRO industry.</div>
+              </div>
+              <div class="border border-gray-100 rounded-xl overflow-hidden">
+                <button class="accordion-trigger w-full flex items-center justify-between p-4 text-left font-semibold text-navy hover:bg-gray-50">
+                  Module 2: Study Design
+                  <span class="text-sm text-gray-500 font-normal mr-4">10 Lessons</span>
+                  <svg class="accordion-icon w-5 h-5 text-gray-400 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                </button>
+                <div class="accordion-content px-4 pb-4 text-sm text-gray-600">Protocol development, randomization, blinding, and endpoints.</div>
+              </div>
+              <div class="border border-gray-100 rounded-xl overflow-hidden">
+                <button class="accordion-trigger w-full flex items-center justify-between p-4 text-left font-semibold text-navy hover:bg-gray-50">
+                  Module 3: GCP Guidelines
+                  <span class="text-sm text-gray-500 font-normal mr-4">12 Lessons</span>
+                  <svg class="accordion-icon w-5 h-5 text-gray-400 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                </button>
+                <div class="accordion-content px-4 pb-4 text-sm text-gray-600">ICH-GCP principles, ethics, informed consent, and documentation.</div>
+              </div>
+              <div class="border border-gray-100 rounded-xl overflow-hidden">
+                <button class="accordion-trigger w-full flex items-center justify-between p-4 text-left font-semibold text-navy hover:bg-gray-50">
+                  Module 4: Data Management
+                  <span class="text-sm text-gray-500 font-normal mr-4">9 Lessons</span>
+                  <svg class="accordion-icon w-5 h-5 text-gray-400 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                </button>
+                <div class="accordion-content px-4 pb-4 text-sm text-gray-600">CRFs, data validation, query management, and database lock.</div>
+              </div>
+              <div class="border border-gray-100 rounded-xl overflow-hidden">
+                <button class="accordion-trigger w-full flex items-center justify-between p-4 text-left font-semibold text-navy hover:bg-gray-50">
+                  Module 5: Monitoring & Audits
+                  <span class="text-sm text-gray-500 font-normal mr-4">11 Lessons</span>
+                  <svg class="accordion-icon w-5 h-5 text-gray-400 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                </button>
+                <div class="accordion-content px-4 pb-4 text-sm text-gray-600">Site visits, SDV, findings, and corrective actions.</div>
+              </div>
+              <div class="border border-gray-100 rounded-xl overflow-hidden">
+                <button class="accordion-trigger w-full flex items-center justify-between p-4 text-left font-semibold text-navy hover:bg-gray-50">
+                  Module 6: Career Guidance
+                  <span class="text-sm text-gray-500 font-normal mr-4">6 Lessons</span>
+                  <svg class="accordion-icon w-5 h-5 text-gray-400 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                </button>
+                <div class="accordion-content px-4 pb-4 text-sm text-gray-600">Resume building, interviews, and placement preparation.</div>
+              </div>
+            </div>
+          </div>
+
+          <div id="instructor" class="tab-panel hidden bg-white rounded-2xl border border-gray-100 p-6 md:p-8 shadow-sm">
+            <h2 class="text-2xl font-bold text-navy mb-6">Meet Your Instructor</h2>
+            <div class="flex flex-col sm:flex-row gap-6 items-start">
+              <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=200&q=80" alt="Dr. Neha Sharma" class="w-24 h-24 rounded-full object-cover">
+              <div>
+                <h3 class="text-xl font-bold text-navy">Dr. Neha Sharma</h3>
+                <p class="text-primary font-medium text-sm">Senior Clinical Research Manager, 15+ Years Experience</p>
+                <p class="mt-3 text-gray-600 leading-relaxed">Dr. Sharma has led clinical trials across Phase I–IV at top CROs including IQVIA and Parexel. She specializes in GCP training and regulatory compliance.</p>
+              </div>
+            </div>
+          </div>
+
+          <div id="reviews" class="tab-panel hidden bg-white rounded-2xl border border-gray-100 p-6 md:p-8 shadow-sm">
+            <h2 class="text-2xl font-bold text-navy mb-6">Student Reviews</h2>
+            <div class="flex flex-col md:flex-row gap-8 mb-8 p-6 bg-light-blue/30 rounded-xl">
+              <div class="text-center md:text-left">
+                <p class="text-5xl font-bold text-navy">4.8</p>
+                <p class="text-amber-500 mt-1">★★★★★</p>
+                <p class="text-sm text-gray-500 mt-1">245 reviews</p>
+              </div>
+              <div class="flex-1 space-y-2">
+                <div class="flex items-center gap-3 text-sm"><span class="w-12">5 ★</span><div class="rating-bar flex-1"><div class="rating-bar-fill" style="width:78%"></div></div><span class="text-gray-500 w-8">78%</span></div>
+                <div class="flex items-center gap-3 text-sm"><span class="w-12">4 ★</span><div class="rating-bar flex-1"><div class="rating-bar-fill" style="width:15%"></div></div><span class="text-gray-500 w-8">15%</span></div>
+                <div class="flex items-center gap-3 text-sm"><span class="w-12">3 ★</span><div class="rating-bar flex-1"><div class="rating-bar-fill" style="width:5%"></div></div><span class="text-gray-500 w-8">5%</span></div>
+                <div class="flex items-center gap-3 text-sm"><span class="w-12">2 ★</span><div class="rating-bar flex-1"><div class="rating-bar-fill" style="width:1%"></div></div><span class="text-gray-500 w-8">1%</span></div>
+                <div class="flex items-center gap-3 text-sm"><span class="w-12">1 ★</span><div class="rating-bar flex-1"><div class="rating-bar-fill" style="width:1%"></div></div><span class="text-gray-500 w-8">1%</span></div>
+              </div>
+            </div>
+            <div class="space-y-4">
+              <div class="p-5 border border-gray-100 rounded-xl">
+                <div class="flex items-center gap-3 mb-3">
+                  <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=60&q=80" alt="" class="w-10 h-10 rounded-full object-cover">
+                  <div><p class="font-bold text-navy">Priya Sharma</p><p class="text-xs text-gray-500">CRA at IQVIA</p></div>
+                  <span class="ml-auto text-amber-500 text-sm">★ 5.0</span>
+                </div>
+                <p class="text-gray-600 text-sm">Excellent course! The practical sessions and case studies prepared me perfectly for my CRA role.</p>
+              </div>
+              <div class="p-5 border border-gray-100 rounded-xl">
+                <div class="flex items-center gap-3 mb-3">
+                  <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&q=80" alt="" class="w-10 h-10 rounded-full object-cover">
+                  <div><p class="font-bold text-navy">Rahul Mehta</p><p class="text-xs text-gray-500">Clinical Trial Coordinator</p></div>
+                  <span class="ml-auto text-amber-500 text-sm">★ 4.8</span>
+                </div>
+                <p class="text-gray-600 text-sm">Dr. Sharma is an amazing instructor. Highly recommend for anyone entering clinical research.</p>
+              </div>
+            </div>
+          </div>
+
+          <div id="faq" class="tab-panel hidden bg-white rounded-2xl border border-gray-100 p-6 md:p-8 shadow-sm">
+            <h2 class="text-2xl font-bold text-navy mb-6">Frequently Asked Questions</h2>
+            <div class="space-y-4">
+              <details class="group border border-gray-100 rounded-xl p-4">
+                <summary class="font-semibold text-navy cursor-pointer">Who can enroll in this course?</summary>
+                <p class="mt-3 text-gray-600 text-sm">Life science graduates, pharmacy students, and healthcare professionals looking to enter clinical research.</p>
+              </details>
+              <details class="group border border-gray-100 rounded-xl p-4">
+                <summary class="font-semibold text-navy cursor-pointer">Is certification included?</summary>
+                <p class="mt-3 text-gray-600 text-sm">Yes, you will receive an industry-recognized certificate upon successful completion.</p>
+              </details>
+              <details class="group border border-gray-100 rounded-xl p-4">
+                <summary class="font-semibold text-navy cursor-pointer">Do you provide placement assistance?</summary>
+                <p class="mt-3 text-gray-600 text-sm">Yes, we offer resume reviews, mock interviews, and referrals to partner CROs.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar -->
+        <aside class="lg:col-span-1">
+          <div class="sticky top-36 space-y-6">
+            <div class="bg-white rounded-2xl border border-gray-100 p-6 shadow-lg">
+              <div class="flex items-baseline gap-3">
+                <span class="text-3xl font-bold text-navy">₹14,999</span>
+                <span class="text-lg text-gray-400 line-through">₹24,999</span>
+                <span class="px-2 py-0.5 bg-green-100 text-green-700 text-xs font-bold rounded">40% OFF</span>
+              </div>
+              <ul class="mt-6 space-y-3 text-sm text-gray-600">
+                <li class="flex items-center gap-2"><svg class="w-4 h-4 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>3 Months Duration</li>
+                <li class="flex items-center gap-2"><svg class="w-4 h-4 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>Self-paced + Live Sessions</li>
+                <li class="flex items-center gap-2"><svg class="w-4 h-4 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>Certificate Included</li>
+                <li class="flex items-center gap-2"><svg class="w-4 h-4 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>Lifetime Access</li>
+                <li class="flex items-center gap-2"><svg class="w-4 h-4 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>Placement Assistance</li>
+              </ul>
+              <a href="/#contact" class="block mt-6 w-full py-3.5 bg-primary text-white text-center font-bold rounded-xl hover:bg-blue-700 transition-colors">Enroll Now</a>
+              <a href="#" class="block mt-3 w-full py-3 text-center text-primary font-semibold border border-primary rounded-xl hover:bg-light-blue transition-colors">Download Brochure</a>
+              <button class="block mt-3 w-full text-sm text-gray-500 hover:text-primary">Share Course</button>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-gray-100 p-6 shadow-sm">
+              <h3 class="font-bold text-navy mb-4">Have Questions?</h3>
+              <p class="text-sm text-gray-600">+91 98765 43210</p>
+              <p class="text-sm text-gray-600 mt-1">info@rainbowresearch.com</p>
+              <a href="https://wa.me/919876543210" class="mt-4 flex items-center justify-center gap-2 w-full py-2.5 bg-[#25D366] text-white font-semibold rounded-xl text-sm hover:opacity-90">Chat on WhatsApp</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="py-12 bg-light-blue/50">
+      <div class="max-w-7xl mx-auto px-4 text-center">
+        <h2 class="text-2xl md:text-3xl font-bold text-navy">Ready to Start Your Career in Clinical Research?</h2>
+        <a href="/#contact" class="inline-block mt-6 px-8 py-3.5 bg-primary text-white font-bold rounded-xl hover:bg-blue-700">Enroll Now</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-navy text-white pt-12 pb-8">
+    <div class="max-w-7xl mx-auto px-4 text-center text-blue-200 text-sm">© 2026 Rainbow Research. All rights reserved.</div>
+  </footer>
+
+  <a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.89-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+
+  <script src="main.js"></script>
+</body>
+</html>
